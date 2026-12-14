@@ -1,0 +1,17 @@
+.openai/
+.wrangler/
+.env
+.env.*
+node_modules/
+promo*/
+qr-en/
+*-making/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.zip
+*.log
+.DS_Store
+Thumbs.db
